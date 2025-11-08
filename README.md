@@ -31,8 +31,8 @@ This project is designed for **small sized applications** with a clean, maintain
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/rani-abha/task-manager.git
-cd task-manager
+git clone https://github.com/rani-abha/task-management
+cd task-management
 ```
 
 ### 🧠 2. Setup Backend
